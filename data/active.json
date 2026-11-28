@@ -321,6 +321,25 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
+  "IDT20604": {
+    "areas": [
+      "Forth River",
+      "Forth River above Paloona Dam",
+      "Wilmot River",
+      "Lower Forth River below Paloona Dam",
+      "Forth River at Below Wilmot",
+      "Wilmot River at Above Forth River"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDT20604",
+    "issued": "2026-11-28T05:03:30Z",
+    "service": "HFW",
+    "started": "2026-11-28T16:11:42Z",
+    "state": "TAS",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for the Forth River"
+  },
   "IDT20605": {
     "areas": [
       "Mersey River",
