@@ -16,6 +16,23 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for New South Wales"
   },
+  "IDN21033": {
+    "areas": [
+      "Northern Rivers",
+      "Northern Tablelands"
+    ],
+    "hazards": [
+      "HEAVY RAINFALL"
+    ],
+    "headline": "Severe storms producing isolated areas of heavy rainfall continue over the northeast of the state.",
+    "id": "IDN21033",
+    "issued": "2026-11-28T15:14:43Z",
+    "service": "WSW",
+    "started": "2026-11-28T16:11:42Z",
+    "state": "NSW",
+    "sub_service": "WST",
+    "title": "Severe Thunderstorm Warning"
+  },
   "IDN36503": {
     "areas": [
       "Upper Murray and Mitta Mitta Rivers",
