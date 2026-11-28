@@ -33,6 +33,22 @@
     "sub_service": "WST",
     "title": "Severe Thunderstorm Warning"
   },
+  "IDN29000": {
+    "areas": [
+      "Northern Tablelands"
+    ],
+    "hazards": [
+      "Warning to Sheep Graziers"
+    ],
+    "headline": "",
+    "id": "IDN29000",
+    "issued": "2026-11-28T11:25:08Z",
+    "service": "WSP",
+    "started": "2026-11-28T16:11:42Z",
+    "state": "NSW",
+    "sub_service": "WSG",
+    "title": "Warning to Sheep Graziers"
+  },
   "IDN36503": {
     "areas": [
       "Upper Murray and Mitta Mitta Rivers",
