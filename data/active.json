@@ -382,6 +382,35 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Meander River"
   },
+  "IDT20612": {
+    "areas": [
+      "Macquarie River",
+      "Lake River",
+      "Brumbys Creek",
+      "Macquarie River - Lake River to Longford",
+      "Macquarie River at Above Westmoor",
+      "Macquarie River at Cressy Pumps",
+      "Tooms River at Tooms Lake",
+      "Macquarie River at Trefusis",
+      "Macquarie River at Mount Morriston",
+      "Macquarie River at Ross",
+      "Macquarie River at Fosterville",
+      "Elizabeth River at Lake Leake",
+      "Elizabeth River at Lake Leake (Downstream)",
+      "Macquarie River at Morningside",
+      "Isis River at Barton",
+      "Lake River at Parknook"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDT20612",
+    "issued": "2026-11-28T05:51:17Z",
+    "service": "HFW",
+    "started": "2026-11-28T16:11:42Z",
+    "state": "TAS",
+    "sub_service": "WFL",
+    "title": "Initial Minor to Moderate Flood Warning for the Macquarie River"
+  },
   "IDT20625": {
     "areas": [
       "Northwest and Central Coastal Rivers",
