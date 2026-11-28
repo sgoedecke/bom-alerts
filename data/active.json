@@ -269,6 +269,26 @@
     "sub_service": "WST",
     "title": "Severe Thunderstorm Warning"
   },
+  "IDQ21035": {
+    "areas": [
+      "Greater Brisbane and Surrounds",
+      "Toowoomba",
+      "Southern Downs",
+      "Scenic Rim",
+      "Lockyer Valley"
+    ],
+    "hazards": [
+      "HEAVY RAINFALL"
+    ],
+    "headline": "Severe storms are bringing localised areas of heavy rainfall to the Southern Downs.",
+    "id": "IDQ21035",
+    "issued": "2026-11-28T15:58:44Z",
+    "service": "WSW",
+    "started": "2026-11-28T16:11:42Z",
+    "state": "QLD",
+    "sub_service": "WST",
+    "title": "Severe Thunderstorm Warning - Southeast Queensland"
+  },
   "IDS20201": {
     "areas": [
       "Spencer Gulf"
