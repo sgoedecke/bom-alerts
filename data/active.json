@@ -667,6 +667,24 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Western Australia"
   },
+  "IDW30000": {
+    "areas": [
+      "Mid West",
+      "North Midlands",
+      "Swan Inland North"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDW30000",
+    "issued": "2026-11-28T05:37:39Z",
+    "service": "WSF",
+    "started": "2026-11-28T16:11:42Z",
+    "state": "WA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDY21010": {
     "areas": [
       "Head Office"
