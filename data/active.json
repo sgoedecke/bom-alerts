@@ -16,6 +16,27 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for New South Wales"
   },
+  "IDN36620": {
+    "areas": [
+      "Upper Macintyre River",
+      "Severn River",
+      "Severn River at Ashford",
+      "Macintyre River at Inverell (Middle Creek)",
+      "Macintyre River at Inverell Ross Hill Bridge",
+      "Macintyre River at Wallangra",
+      "Frazers Creek at Westholme (Ashford Rd)",
+      "Macintyre River at Yetman Bridge"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDN36620",
+    "issued": "2026-11-29T03:15:25Z",
+    "service": "HFW",
+    "started": "2026-11-29T16:17:04Z",
+    "state": "NSW",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for the Severn River"
+  },
   "IDN36632": {
     "areas": [
       "Paroo River (NSW)",
