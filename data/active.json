@@ -449,6 +449,30 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Ovens River"
   },
+  "IDV36641": {
+    "areas": [
+      "Seven and Castle Creeks",
+      "Seven Creeks to Euroa",
+      "Seven Creeks at Euroa",
+      "Seven Creeks at Strathbogie",
+      "Seven Creeks at Polly McQuinns Weir (Downstream)",
+      "Seven Creeks at Galls Gap Road",
+      "Seven Creeks at Kialla West",
+      "Castle Creek at Telfords Bridge",
+      "Castle Creek at Arcadia",
+      "Honeysuckle Creek at Violet Town (Upstream)",
+      "Stoney Creek at Tamleugh"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDV36641",
+    "issued": "2026-11-29T01:09:05Z",
+    "service": "HFW",
+    "started": "2026-11-29T16:17:04Z",
+    "state": "VIC",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for the Seven Creeks"
+  },
   "IDV36810": {
     "areas": [
       "Loddon River",
