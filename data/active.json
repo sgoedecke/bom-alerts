@@ -344,6 +344,22 @@
     "sub_service": "WFT",
     "title": "Initial Flood Watch for parts of the North West, North, and North East of Tasmania"
   },
+  "IDT38200": {
+    "areas": [
+      "Western"
+    ],
+    "hazards": [
+      "snow"
+    ],
+    "headline": "",
+    "id": "IDT38200",
+    "issued": "2026-11-28T22:52:42Z",
+    "service": "WSP",
+    "started": "2026-11-29T00:39:46Z",
+    "state": "TAS",
+    "sub_service": "WBU",
+    "title": "Bush Walkers Weather Alert"
+  },
   "IDV20600": {
     "areas": [
       "West Coast: SA-VIC Border to Cape Otway",
