@@ -116,27 +116,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
-  "IDV36620": {
-    "areas": [
-      "Kiewa River",
-      "Kiewa River to Mongans Bridge",
-      "Kiewa River downstream of Mongans Bridge",
-      "Kiewa River Channel at Kiewa",
-      "Kiewa River at Bandiana",
-      "Kiewa River at Mongans Bridge",
-      "Kiewa River Anabranch at Kiewa",
-      "Yackandandah Creek at Osbornes Flat"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDV36620",
-    "issued": "2026-11-28T04:38:55Z",
-    "service": "HFW",
-    "started": "2026-11-28T16:11:42Z",
-    "state": "VIC",
-    "sub_service": "WFL",
-    "title": "Initial Minor Flood Warning for the Kiewa River"
-  },
   "IDV36810": {
     "areas": [
       "Loddon River",
