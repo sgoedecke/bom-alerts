@@ -215,6 +215,23 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
+  "IDV20600": {
+    "areas": [
+      "West Coast: SA-VIC Border to Cape Otway",
+      "Central Coast: Cape Otway to Wilsons Promontory"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDV20600",
+    "issued": "2026-12-01T23:00:00Z",
+    "service": "WSM",
+    "started": "2026-12-02T04:30:50Z",
+    "state": "VIC",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for Victoria"
+  },
   "IDV36810": {
     "areas": [
       "Loddon River",
