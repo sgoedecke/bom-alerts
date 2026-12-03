@@ -65,42 +65,6 @@
     "sub_service": "WFL",
     "title": "Minor Flood Warning for the Lower Condamine River"
   },
-  "IDQ20835": {
-    "areas": [
-      "Macintyre and Weir Rivers",
-      "Macintyre River downstream of Holdfast",
-      "Macintyre River at Goondiwindi",
-      "Severn River at Ashford",
-      "Quart Pot Creek at Stanthorpe",
-      "Pike Creek at Glenlyon Dam HW",
-      "Dumaresq River at Bonshaw",
-      "Dumaresq River at Texas",
-      "Macintyre Brook at Barongarook",
-      "Macintyre Brook at Coolmunda Dam HG",
-      "Macintyre Brook at Inglewood Bridge",
-      "Macintyre Brook at Booba Sands",
-      "Macintyre River at New Kildonan",
-      "Macintyre River at Boggabilla",
-      "Callandoon Creek at Oonavale",
-      "Macintyre River at Terrewah",
-      "Weir River at O'Connor",
-      "Weir River at Retreat Bridge",
-      "Weir River at Gunn Bridge (DNRM)",
-      "Yarrill Creek at Medpark Bridge",
-      "Weir River at Giddi Giddi South",
-      "Weir River at Jericho",
-      "Barwon River at Mungindi"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDQ20835",
-    "issued": "2026-12-01T23:55:44Z",
-    "service": "HFW",
-    "started": "2026-12-02T04:30:50Z",
-    "state": "QLD",
-    "sub_service": "WFL",
-    "title": "Minor Flood Warning for the Macintyre River"
-  },
   "IDQ20850": {
     "areas": [
       "Paroo River (QLD)",
