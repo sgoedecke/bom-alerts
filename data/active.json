@@ -16,6 +16,22 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for New South Wales"
   },
+  "IDN21033": {
+    "areas": [
+      "Upper Western"
+    ],
+    "hazards": [
+      "HEAVY RAINFALL"
+    ],
+    "headline": "Isolated thunderstorms with heavy rainfall about the Upper West of the state.",
+    "id": "IDN21033",
+    "issued": "2026-12-03T07:50:34Z",
+    "service": "WSW",
+    "started": "2026-12-03T09:04:14Z",
+    "state": "NSW",
+    "sub_service": "WST",
+    "title": "Severe Thunderstorm Warning"
+  },
   "IDN36632": {
     "areas": [
       "Paroo River (NSW)",
