@@ -32,6 +32,23 @@
     "sub_service": "WST",
     "title": "Severe Thunderstorm Warning"
   },
+  "IDN22000": {
+    "areas": [
+      "Eastern Riverina",
+      "Southern Riverina"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDN22000",
+    "issued": "2026-12-02T19:15:52Z",
+    "service": "WSF",
+    "started": "2026-12-03T09:04:14Z",
+    "state": "NSW",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDN36632": {
     "areas": [
       "Paroo River (NSW)",
