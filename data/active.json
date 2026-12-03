@@ -181,6 +181,23 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Bulloo River"
   },
+  "IDQ21033": {
+    "areas": [
+      "Central West",
+      "Maranoa and Warrego"
+    ],
+    "hazards": [
+      "HEAVY RAINFALL"
+    ],
+    "headline": "Isolated heavy rainfall about the southern interior.",
+    "id": "IDQ21033",
+    "issued": "2026-12-03T07:51:29Z",
+    "service": "WSW",
+    "started": "2026-12-03T09:04:14Z",
+    "state": "QLD",
+    "sub_service": "WST",
+    "title": "Severe Thunderstorm Warning"
+  },
   "IDT20100": {
     "areas": [
       "East of Flinders Island: Northern Tip of Flinders Island to St Helens Point"
