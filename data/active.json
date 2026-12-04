@@ -110,6 +110,30 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Upper Balonne River"
   },
+  "IDQ20840": {
+    "areas": [
+      "Moonie River",
+      "Moonie River to Flinton",
+      "Moonie River at Flinton Town",
+      "Moonie River at The Deep Crossing",
+      "Moonie River at Tartha",
+      "Moonie River at Kinkora",
+      "Moonie River at Flinton",
+      "Teelba Creek at Teelba",
+      "Moonie River at Nindigully",
+      "Moonie River at Nindigully TM",
+      "Moonie River at Fenton"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDQ20840",
+    "issued": "2026-12-03T22:05:14Z",
+    "service": "HFW",
+    "started": "2026-12-04T09:56:15Z",
+    "state": "QLD",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for the Moonie River"
+  },
   "IDQ20850": {
     "areas": [
       "Paroo River (QLD)",
