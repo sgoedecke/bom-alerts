@@ -148,23 +148,6 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Bulloo River"
   },
-  "IDS20299": {
-    "areas": [
-      "Riverland",
-      "Murraylands"
-    ],
-    "hazards": [
-      "Extreme Fire Danger"
-    ],
-    "headline": "",
-    "id": "IDS20299",
-    "issued": "2026-12-02T19:19:49Z",
-    "service": "WSF",
-    "started": "2026-12-03T09:04:14Z",
-    "state": "SA",
-    "sub_service": "WFW",
-    "title": "Fire Weather Warning"
-  },
   "IDT20100": {
     "areas": [
       "East of Flinders Island: Northern Tip of Flinders Island to St Helens Point"
