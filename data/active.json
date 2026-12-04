@@ -311,6 +311,25 @@
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
   },
+  "IDW30100": {
+    "areas": [
+      "Watheroo",
+      "Lockwood",
+      "Mortlock",
+      "Avon"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDW30100",
+    "issued": "2026-12-04T06:05:03Z",
+    "service": "WSF",
+    "started": "2026-12-04T09:56:15Z",
+    "state": "WA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDY21030": {
     "areas": [
       "Head Office"
