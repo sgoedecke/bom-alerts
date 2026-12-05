@@ -231,24 +231,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Western Australia"
   },
-  "IDW21033": {
-    "areas": [
-      "Gascoyne",
-      "Goldfields",
-      "South Interior"
-    ],
-    "hazards": [
-      "DAMAGING WINDS"
-    ],
-    "headline": "Damaging winds with thunderstorms inland",
-    "id": "IDW21033",
-    "issued": "2026-12-04T07:56:31Z",
-    "service": "WSW",
-    "started": "2026-12-04T09:56:15Z",
-    "state": "WA",
-    "sub_service": "WST",
-    "title": "Severe Thunderstorm Warning"
-  },
   "IDW30000": {
     "areas": [
       "North Midlands"
