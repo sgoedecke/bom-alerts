@@ -126,6 +126,31 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Bulloo River"
   },
+  "IDS20201": {
+    "areas": [
+      "Far West Coast: WA-SA Border to Fowlers Bay",
+      "Upper West Coast: Fowlers Bay to Elliston",
+      "Lower West Coast: Elliston to Cape Carnot",
+      "Central Coast",
+      "South Central Coast",
+      "Spencer Gulf",
+      "Gulf St Vincent",
+      "Investigator Strait",
+      "Upper South East Coast: Murray Mouth to Cape Jaffa",
+      "Lower South East Coast: Cape Jaffa to SA-VIC Border"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDS20201",
+    "issued": "2026-12-04T23:00:00Z",
+    "service": "WSM",
+    "started": "2026-12-05T01:48:25Z",
+    "state": "SA",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for South Australia"
+  },
   "IDT20100": {
     "areas": [
       "East of Flinders Island: Northern Tip of Flinders Island to St Helens Point"
