@@ -16,22 +16,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for New South Wales"
   },
-  "IDN22001": {
-    "areas": [
-      "Lower Central West Plains"
-    ],
-    "hazards": [
-      "Extreme Fire Danger"
-    ],
-    "headline": "",
-    "id": "IDN22001",
-    "issued": "2026-12-03T05:11:13Z",
-    "service": "WSF",
-    "started": "2026-12-03T09:04:14Z",
-    "state": "NSW",
-    "sub_service": "WFW",
-    "title": "Fire Weather Warning"
-  },
   "IDN36632": {
     "areas": [
       "Paroo River (NSW)",
