@@ -280,6 +280,23 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Victoria"
   },
+  "IDV22000": {
+    "areas": [
+      "Mallee",
+      "Wimmera"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDV22000",
+    "issued": "2026-12-05T05:09:33Z",
+    "service": "WSF",
+    "started": "2026-12-05T16:23:14Z",
+    "state": "VIC",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDV36810": {
     "areas": [
       "Loddon River",
