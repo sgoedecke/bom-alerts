@@ -221,30 +221,6 @@
     "sub_service": "WSG",
     "title": "Warning to Sheep Graziers"
   },
-  "IDS20290": {
-    "areas": [
-      "West Coast",
-      "Eastern Eyre Peninsula",
-      "Lower Eyre Peninsula",
-      "Mid North",
-      "Mount Lofty Ranges",
-      "Yorke Peninsula",
-      "Riverland",
-      "Murraylands",
-      "Upper South East"
-    ],
-    "hazards": [
-      "Extreme Fire Danger"
-    ],
-    "headline": "",
-    "id": "IDS20290",
-    "issued": "2026-12-05T05:42:16Z",
-    "service": "WSF",
-    "started": "2026-12-05T16:23:14Z",
-    "state": "SA",
-    "sub_service": "WFW",
-    "title": "Fire Weather Warning"
-  },
   "IDS21037": {
     "areas": [
       "North West Pastoral",
