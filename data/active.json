@@ -54,6 +54,24 @@
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
   },
+  "IDN28522": {
+    "areas": [
+      "Hunter Coast: Seal Rocks to Broken Bay",
+      "Sydney Coast: Broken Bay to Port Hacking",
+      "Illawarra Coast: Port Hacking to Ulladulla"
+    ],
+    "hazards": [
+      "Hazardous Surf Warning"
+    ],
+    "headline": "",
+    "id": "IDN28522",
+    "issued": "2026-12-06T06:09:27Z",
+    "service": "WSM",
+    "started": "2026-12-06T16:23:39Z",
+    "state": "NSW",
+    "sub_service": "WHS",
+    "title": "Hazardous Surf Warning for New South Wales"
+  },
   "IDN29000": {
     "areas": [
       "Snowy Mountains"
