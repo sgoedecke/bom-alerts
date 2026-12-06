@@ -364,20 +364,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Western Australia"
   },
-  "IDY21030": {
-    "areas": [
-      "Head Office"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDY21030",
-    "issued": "2026-11-29T11:58:11Z",
-    "service": "WSM",
-    "started": "2026-11-29T16:17:04Z",
-    "state": "AUS",
-    "sub_service": "WOW",
-    "title": "GALE WARNING 4 FOR WESTERN AND SOUTHERN AREAS"
-  },
   "IDY21040": {
     "areas": [
       "Head Office"
