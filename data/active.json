@@ -237,25 +237,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
-  "IDT21037": {
-    "areas": [
-      "Central North",
-      "North East",
-      "East Coast",
-      "Midlands"
-    ],
-    "hazards": [
-      "DAMAGING WINDS"
-    ],
-    "headline": "Damaging winds developing across parts of the east coast during Sunday",
-    "id": "IDT21037",
-    "issued": "2026-12-05T11:47:22Z",
-    "service": "WSW",
-    "started": "2026-12-05T16:23:14Z",
-    "state": "TAS",
-    "sub_service": "WSW",
-    "title": "Severe Weather Warning"
-  },
   "IDT29000": {
     "areas": [
       "King Island",
