@@ -273,29 +273,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Victoria"
   },
-  "IDV29000": {
-    "areas": [
-      "Wimmera",
-      "North Central",
-      "North East",
-      "South West",
-      "Central",
-      "West and South Gippsland",
-      "East Gippsland"
-    ],
-    "hazards": [
-      "Warning to Sheep Graziers",
-      "Cancellation of Warning to Sheep Graziers"
-    ],
-    "headline": "",
-    "id": "IDV29000",
-    "issued": "2026-12-05T23:38:29Z",
-    "service": "WSP",
-    "started": "2026-12-06T00:58:47Z",
-    "state": "VIC",
-    "sub_service": "WSG",
-    "title": "Warning to Sheep Graziers"
-  },
   "IDV36810": {
     "areas": [
       "Loddon River",
