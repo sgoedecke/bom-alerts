@@ -224,22 +224,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for South Australia"
   },
-  "IDS20242": {
-    "areas": [
-      "Mount Lofty Ranges"
-    ],
-    "hazards": [
-      "Warning to Sheep Graziers"
-    ],
-    "headline": "",
-    "id": "IDS20242",
-    "issued": "2026-12-06T00:07:40Z",
-    "service": "WSP",
-    "started": "2026-12-06T00:58:47Z",
-    "state": "SA",
-    "sub_service": "WSG",
-    "title": "Warning to Sheep Graziers"
-  },
   "IDS20299": {
     "areas": [
       "North East Pastoral"
