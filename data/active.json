@@ -181,6 +181,22 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
+  "IDT29000": {
+    "areas": [
+      "South East"
+    ],
+    "hazards": [
+      "Warning to Sheep Graziers"
+    ],
+    "headline": "",
+    "id": "IDT29000",
+    "issued": "2026-12-07T18:17:43Z",
+    "service": "WSP",
+    "started": "2026-12-07T20:47:21Z",
+    "state": "TAS",
+    "sub_service": "WSG",
+    "title": "Warning to Sheep Graziers"
+  },
   "IDV20600": {
     "areas": [
       "West Coast: SA-VIC Border to Cape Otway",
