@@ -256,24 +256,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
-  "IDT29000": {
-    "areas": [
-      "King Island",
-      "North West Coast",
-      "South East"
-    ],
-    "hazards": [
-      "Warning to Sheep Graziers"
-    ],
-    "headline": "",
-    "id": "IDT29000",
-    "issued": "2026-12-05T00:02:32Z",
-    "service": "WSP",
-    "started": "2026-12-05T01:48:25Z",
-    "state": "TAS",
-    "sub_service": "WSG",
-    "title": "Warning to Sheep Graziers"
-  },
   "IDT38200": {
     "areas": [
       "Central Plateau",
