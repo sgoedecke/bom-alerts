@@ -72,22 +72,6 @@
     "sub_service": "WHS",
     "title": "Hazardous Surf Warning for New South Wales"
   },
-  "IDN29000": {
-    "areas": [
-      "Snowy Mountains"
-    ],
-    "hazards": [
-      "Warning to Sheep Graziers"
-    ],
-    "headline": "",
-    "id": "IDN29000",
-    "issued": "2026-12-05T23:36:54Z",
-    "service": "WSP",
-    "started": "2026-12-06T00:58:47Z",
-    "state": "NSW",
-    "sub_service": "WSG",
-    "title": "Warning to Sheep Graziers"
-  },
   "IDN36632": {
     "areas": [
       "Paroo River (NSW)",
