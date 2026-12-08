@@ -255,6 +255,22 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Loddon River"
   },
+  "IDW20100": {
+    "areas": [
+      "Pilbara Coast West: Cape Preston to North West Cape"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDW20100",
+    "issued": "2026-12-08T17:01:00Z",
+    "service": "WSM",
+    "started": "2026-12-08T19:32:37Z",
+    "state": "WA",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for Western Australia"
+  },
   "IDW30000": {
     "areas": [
       "Ashburton Coast"
