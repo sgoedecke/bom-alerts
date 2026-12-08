@@ -231,20 +231,6 @@
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
   },
-  "IDY21050": {
-    "areas": [
-      "Head Office"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDY21050",
-    "issued": "2026-12-06T00:10:03Z",
-    "service": "WSM",
-    "started": "2026-12-06T00:58:47Z",
-    "state": "AUS",
-    "sub_service": "WOW",
-    "title": "GALE WARNING 6 FOR SOUTHEASTERN AND SOUTHERN AREAS"
-  },
   "IDY21070": {
     "areas": [
       "Head Office"
