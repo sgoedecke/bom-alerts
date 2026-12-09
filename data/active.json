@@ -51,29 +51,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
-  "IDT21037": {
-    "areas": [
-      "Furneaux Islands",
-      "North West Coast",
-      "Central North",
-      "Midlands",
-      "Upper Derwent Valley",
-      "South East",
-      "Central Plateau",
-      "Western"
-    ],
-    "hazards": [
-      "DAMAGING WINDS"
-    ],
-    "headline": "Damaging winds today about central and southern parts of the state, and the Furneaux Islands.",
-    "id": "IDT21037",
-    "issued": "2026-12-08T17:40:28Z",
-    "service": "WSW",
-    "started": "2026-12-08T19:32:37Z",
-    "state": "TAS",
-    "sub_service": "WSW",
-    "title": "Severe Weather Warning"
-  },
   "IDT29000": {
     "areas": [
       "South East"
