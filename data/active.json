@@ -150,20 +150,6 @@
     "sub_service": "WOW",
     "title": "GALE WARNING 1 FOR WESTERN AREA"
   },
-  "IDY21070": {
-    "areas": [
-      "Head Office"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDY21070",
-    "issued": "2026-12-07T00:05:55Z",
-    "service": "WSM",
-    "started": "2026-12-07T01:13:45Z",
-    "state": "AUS",
-    "sub_service": "WOW",
-    "title": "GALE WARNING 8 FOR SOUTHERN AREA"
-  },
   "IDY21090": {
     "areas": [
       "Head Office"
