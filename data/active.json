@@ -35,35 +35,6 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Paroo River (NSW)"
   },
-  "IDQ20831": {
-    "areas": [
-      "Upper Balonne and Maranoa Rivers",
-      "Balonne River to Surat",
-      "Balonne River at Warkon",
-      "Balonne River at Surat",
-      "Dogwood Ck at Miles Alert",
-      "Balonne R at Warkon",
-      "Bungil Ck at Tabers TM",
-      "Bungil Ck at Tindarra TM",
-      "Bungil Ck at Roma TM",
-      "Balonne R at Surat (manual)",
-      "Balonne R at Weribone TM",
-      "Balonne R at Warroo TM",
-      "Maranoa R at Forest Vale TM",
-      "Maranoa R at Woodlands",
-      "Maranoa R at Old Cashmere TM",
-      "Balonne R at Beardmore Dam TM"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDQ20831",
-    "issued": "2026-12-03T00:10:40Z",
-    "service": "HFW",
-    "started": "2026-12-03T09:04:14Z",
-    "state": "QLD",
-    "sub_service": "WFL",
-    "title": "Initial Minor Flood Warning for the Upper Balonne River"
-  },
   "IDQ20840": {
     "areas": [
       "Moonie River",
