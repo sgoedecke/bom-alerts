@@ -64,22 +64,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
-  "IDW30000": {
-    "areas": [
-      "Ashburton Coast"
-    ],
-    "hazards": [
-      "Extreme Fire Danger"
-    ],
-    "headline": "",
-    "id": "IDW30000",
-    "issued": "2026-12-07T17:53:01Z",
-    "service": "WSF",
-    "started": "2026-12-07T20:47:21Z",
-    "state": "WA",
-    "sub_service": "WFW",
-    "title": "Fire Weather Warning"
-  },
   "IDY21000": {
     "areas": [
       "Head Office"
