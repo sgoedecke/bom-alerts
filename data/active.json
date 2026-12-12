@@ -34,6 +34,22 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Paroo River (NSW)"
   },
+  "IDS20290": {
+    "areas": [
+      "Riverland"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDS20290",
+    "issued": "2026-12-12T17:35:16Z",
+    "service": "WSF",
+    "started": "2026-12-12T23:07:29Z",
+    "state": "SA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDW20100": {
     "areas": [
       "Gascoyne Coast: Cape Cuvier to Kalbarri"
