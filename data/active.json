@@ -18,20 +18,6 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Paroo River (NSW)"
   },
-  "IDY21010": {
-    "areas": [
-      "Head Office"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDY21010",
-    "issued": "2026-12-09T17:58:11Z",
-    "service": "WSM",
-    "started": "2026-12-09T22:27:48Z",
-    "state": "AUS",
-    "sub_service": "WOW",
-    "title": "GALE WARNING 2 FOR SOUTHERN AREA"
-  },
   "IDY21020": {
     "areas": [
       "Head Office"
