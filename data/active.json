@@ -50,6 +50,27 @@
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
   },
+  "IDT20100": {
+    "areas": [
+      "South East Coast: Tasman Island to South East Cape",
+      "Central North Coast: Stanley to Northern Tip of Flinders Island",
+      "Banks Strait and Franklin Sound",
+      "East of Flinders Island: Northern Tip of Flinders Island to St Helens Point",
+      "Lower East Coast: Wineglass Bay to Tasman Island",
+      "South West Coast: South East Cape to Low Rocky Point"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDT20100",
+    "issued": "2026-12-12T23:00:00Z",
+    "service": "WSM",
+    "started": "2026-12-12T23:07:29Z",
+    "state": "TAS",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for Tasmania"
+  },
   "IDW20100": {
     "areas": [
       "Gascoyne Coast: Cape Cuvier to Kalbarri"
