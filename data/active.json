@@ -18,22 +18,6 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Paroo River (NSW)"
   },
-  "IDT20100": {
-    "areas": [
-      "East of Flinders Island: Northern Tip of Flinders Island to St Helens Point"
-    ],
-    "hazards": [
-      "Strong Wind Warning"
-    ],
-    "headline": "",
-    "id": "IDT20100",
-    "issued": "2026-11-19T11:00:00Z",
-    "service": "WSM",
-    "started": "2026-11-19T16:34:59Z",
-    "state": "TAS",
-    "sub_service": "WMS",
-    "title": "Marine Wind Warning Summary for Tasmania"
-  },
   "IDY21000": {
     "areas": [
       "Head Office"
