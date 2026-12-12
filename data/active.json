@@ -34,6 +34,22 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Paroo River (NSW)"
   },
+  "IDW20100": {
+    "areas": [
+      "Gascoyne Coast: Cape Cuvier to Kalbarri"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDW20100",
+    "issued": "2026-12-11T23:01:00Z",
+    "service": "WSM",
+    "started": "2026-12-12T00:31:21Z",
+    "state": "WA",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for Western Australia"
+  },
   "IDY21020": {
     "areas": [
       "Head Office"
