@@ -86,5 +86,22 @@
     "state": "WA",
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Western Australia"
+  },
+  "IDW21033": {
+    "areas": [
+      "Kimberley",
+      "North Interior"
+    ],
+    "hazards": [
+      "HEAVY RAINFALL"
+    ],
+    "headline": "Heavy rain with slow moving thunderstorms in the southern Kimberley.",
+    "id": "IDW21033",
+    "issued": "2026-12-12T22:22:37Z",
+    "service": "WSW",
+    "started": "2026-12-12T23:07:29Z",
+    "state": "WA",
+    "sub_service": "WST",
+    "title": "Severe Thunderstorm Warning"
   }
 }
