@@ -87,6 +87,22 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Western Australia"
   },
+  "IDW30000": {
+    "areas": [
+      "Burrup"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDW30000",
+    "issued": "2026-12-13T19:16:03Z",
+    "service": "WSF",
+    "started": "2026-12-13T22:52:03Z",
+    "state": "WA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDY21040": {
     "areas": [
       "Head Office"
