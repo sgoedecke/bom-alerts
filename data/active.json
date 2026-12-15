@@ -1,4 +1,20 @@
 {
+  "IDN22000": {
+    "areas": [
+      "Southern Slopes"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDN22000",
+    "issued": "2026-12-14T17:35:42Z",
+    "service": "WSF",
+    "started": "2026-12-15T03:39:34Z",
+    "state": "NSW",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDT20100": {
     "areas": [
       "South East Coast: Tasman Island to South East Cape",
