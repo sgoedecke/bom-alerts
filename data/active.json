@@ -15,6 +15,27 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for New South Wales"
   },
+  "IDS20201": {
+    "areas": [
+      "Upper West Coast: Fowlers Bay to Elliston",
+      "Lower West Coast: Elliston to Cape Carnot",
+      "Spencer Gulf",
+      "Gulf St Vincent",
+      "Investigator Strait",
+      "Upper South East Coast: Murray Mouth to Cape Jaffa"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDS20201",
+    "issued": "2026-12-15T23:00:00Z",
+    "service": "WSM",
+    "started": "2026-12-16T02:57:12Z",
+    "state": "SA",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for South Australia"
+  },
   "IDT20100": {
     "areas": [
       "South East Coast: Tasman Island to South East Cape",
