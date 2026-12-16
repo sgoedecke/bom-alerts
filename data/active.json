@@ -57,6 +57,24 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
+  "IDV20600": {
+    "areas": [
+      "Central Coast: Cape Otway to Wilsons Promontory",
+      "Central Gippsland Coast: Wilsons Promontory to Lakes Entrance",
+      "East Gippsland Coast: Lakes Entrance to 60nm east of Gabo Island"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDV20600",
+    "issued": "2026-12-15T23:00:00Z",
+    "service": "WSM",
+    "started": "2026-12-16T02:57:12Z",
+    "state": "VIC",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for Victoria"
+  },
   "IDW20100": {
     "areas": [
       "Gascoyne Coast: Cape Cuvier to Kalbarri"
