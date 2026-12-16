@@ -92,6 +92,24 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Victoria"
   },
+  "IDV22000": {
+    "areas": [
+      "Mallee",
+      "Northern Country",
+      "Wimmera"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDV22000",
+    "issued": "2026-12-16T17:32:41Z",
+    "service": "WSF",
+    "started": "2026-12-16T17:58:00Z",
+    "state": "VIC",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDW20100": {
     "areas": [
       "Gascoyne Coast: Cape Cuvier to Kalbarri"
