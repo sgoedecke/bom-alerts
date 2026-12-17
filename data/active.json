@@ -15,23 +15,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for New South Wales"
   },
-  "IDQ21033": {
-    "areas": [
-      "Maranoa and Warrego",
-      "Darling Downs and Granite Belt"
-    ],
-    "hazards": [
-      "HEAVY RAINFALL"
-    ],
-    "headline": "Severe thunderstorms with heavy rainfall about southern inland Queensland.",
-    "id": "IDQ21033",
-    "issued": "2026-12-17T13:04:52Z",
-    "service": "WSW",
-    "started": "2026-12-17T14:23:03Z",
-    "state": "QLD",
-    "sub_service": "WST",
-    "title": "Severe Thunderstorm Warning"
-  },
   "IDS20201": {
     "areas": [
       "Upper West Coast: Fowlers Bay to Elliston",
