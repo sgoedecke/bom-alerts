@@ -40,6 +40,27 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for South Australia"
   },
+  "IDS20299": {
+    "areas": [
+      "West Coast",
+      "Eastern Eyre Peninsula",
+      "Mid North",
+      "Mount Lofty Ranges",
+      "Yorke Peninsula",
+      "Upper South East"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDS20299",
+    "issued": "2026-12-18T06:07:55Z",
+    "service": "WSF",
+    "started": "2026-12-18T13:54:33Z",
+    "state": "SA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDT20100": {
     "areas": [
       "South East Coast: Tasman Island to South East Cape",
