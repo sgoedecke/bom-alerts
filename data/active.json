@@ -20,23 +20,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for South Australia"
   },
-  "IDS20290": {
-    "areas": [
-      "Riverland",
-      "Upper South East"
-    ],
-    "hazards": [
-      "Extreme Fire Danger"
-    ],
-    "headline": "",
-    "id": "IDS20290",
-    "issued": "2026-12-16T17:54:06Z",
-    "service": "WSF",
-    "started": "2026-12-16T17:58:00Z",
-    "state": "SA",
-    "sub_service": "WFW",
-    "title": "Fire Weather Warning"
-  },
   "IDT20100": {
     "areas": [
       "South East Coast: Tasman Island to South East Cape",
