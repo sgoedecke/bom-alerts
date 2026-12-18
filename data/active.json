@@ -1,4 +1,24 @@
 {
+  "IDN21033": {
+    "areas": [
+      "Northern Rivers",
+      "Mid North Coast",
+      "Hunter",
+      "Northern Tablelands",
+      "North West Slopes and Plains"
+    ],
+    "hazards": [
+      "HEAVY, LOCALLY INTENSE RAINFALL"
+    ],
+    "headline": "INTENSE RAINFALL OCCURRING NEAR LISMORE",
+    "id": "IDN21033",
+    "issued": "2026-12-18T13:32:03Z",
+    "service": "WSW",
+    "started": "2026-12-18T13:54:33Z",
+    "state": "NSW",
+    "sub_service": "WST",
+    "title": "Severe Thunderstorm Warning"
+  },
   "IDS20201": {
     "areas": [
       "Upper West Coast: Fowlers Bay to Elliston",
