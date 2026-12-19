@@ -124,5 +124,19 @@
     "state": "WA",
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
+  },
+  "IDY21090": {
+    "areas": [
+      "Head Office"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDY21090",
+    "issued": "2026-12-19T11:56:48Z",
+    "service": "WSM",
+    "started": "2026-12-19T13:15:08Z",
+    "state": "AUS",
+    "sub_service": "WOW",
+    "title": "GALE WARNING 10 FOR WESTERN AND SOUTHERN AREAS"
   }
 }
