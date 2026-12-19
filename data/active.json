@@ -54,6 +54,31 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
+  "IDW20100": {
+    "areas": [
+      "Ningaloo Coast: North West Cape to Cape Cuvier",
+      "Pilbara Coast West: Cape Preston to North West Cape",
+      "Gascoyne Coast: Cape Cuvier to Kalbarri",
+      "Geraldton Coast: Kalbarri to Jurien Bay",
+      "Lancelin Coast: Jurien Bay to Two Rocks",
+      "Perth Coast: Two Rocks to Dawesville",
+      "Bunbury Geographe Coast: Dawesville to Cape Naturaliste",
+      "Esperance Coast: Bremer Bay to Israelite Bay",
+      "Eucla Coast: Israelite Bay to WA-SA Border",
+      "Perth Local Waters"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDW20100",
+    "issued": "2026-12-19T21:15:02Z",
+    "service": "WSM",
+    "started": "2026-12-19T22:10:59Z",
+    "state": "WA",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for Western Australia"
+  },
   "IDW30000": {
     "areas": [
       "Exmouth Gulf Coast"
