@@ -17,23 +17,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Queensland"
   },
-  "IDQ21033": {
-    "areas": [
-      "Northern Goldfields and Upper Flinders",
-      "Herbert and Lower Burdekin"
-    ],
-    "hazards": [
-      "INTENSE RAINFALL"
-    ],
-    "headline": "Slow moving thunderstorms producing heavy to LOCALLY INTENSE rainfall.",
-    "id": "IDQ21033",
-    "issued": "2026-12-19T12:07:54Z",
-    "service": "WSW",
-    "started": "2026-12-19T13:15:08Z",
-    "state": "QLD",
-    "sub_service": "WST",
-    "title": "Severe Thunderstorm Warning"
-  },
   "IDS20290": {
     "areas": [
       "Yorke Peninsula"
