@@ -57,19 +57,5 @@
     "state": "VIC",
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
-  },
-  "IDY21080": {
-    "areas": [
-      "Head Office"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDY21080",
-    "issued": "2026-12-18T11:54:59Z",
-    "service": "WSM",
-    "started": "2026-12-18T13:54:33Z",
-    "state": "AUS",
-    "sub_service": "WOW",
-    "title": "GALE WARNING 9 FOR SOUTHERN AREA"
   }
 }
