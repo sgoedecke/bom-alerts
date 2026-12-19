@@ -54,23 +54,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
-  "IDV22001": {
-    "areas": [
-      "Mallee",
-      "Wimmera"
-    ],
-    "hazards": [
-      "Extreme Fire Danger"
-    ],
-    "headline": "",
-    "id": "IDV22001",
-    "issued": "2026-12-18T04:38:44Z",
-    "service": "WSF",
-    "started": "2026-12-18T13:54:33Z",
-    "state": "VIC",
-    "sub_service": "WFW",
-    "title": "Fire Weather Warning"
-  },
   "IDW30000": {
     "areas": [
       "Exmouth Gulf Coast"
