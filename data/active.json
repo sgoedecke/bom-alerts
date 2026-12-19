@@ -1,4 +1,22 @@
 {
+  "IDQ20085": {
+    "areas": [
+      "Sunshine Coast Waters: Double Island Point to Cape Moreton",
+      "Moreton Bay",
+      "Gold Coast Waters: Cape Moreton to Point Danger"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDQ20085",
+    "issued": "2026-12-19T11:00:00Z",
+    "service": "WSM",
+    "started": "2026-12-19T13:15:08Z",
+    "state": "QLD",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for Queensland"
+  },
   "IDS20299": {
     "areas": [
       "West Coast",
