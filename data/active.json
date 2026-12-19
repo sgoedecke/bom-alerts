@@ -108,5 +108,21 @@
     "state": "VIC",
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
+  },
+  "IDW30000": {
+    "areas": [
+      "Exmouth Gulf Coast"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDW30000",
+    "issued": "2026-12-19T07:40:48Z",
+    "service": "WSF",
+    "started": "2026-12-19T13:15:08Z",
+    "state": "WA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
   }
 }
