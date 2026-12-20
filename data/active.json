@@ -1,4 +1,20 @@
 {
+  "IDS20201": {
+    "areas": [
+      "Far West Coast: WA-SA Border to Fowlers Bay"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDS20201",
+    "issued": "2026-12-20T11:00:00Z",
+    "service": "WSM",
+    "started": "2026-12-20T13:21:22Z",
+    "state": "SA",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for South Australia"
+  },
   "IDW20100": {
     "areas": [
       "Ningaloo Coast: North West Cape to Cape Cuvier",
