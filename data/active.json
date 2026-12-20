@@ -1,4 +1,25 @@
 {
+  "IDN20400": {
+    "areas": [
+      "Macquarie Coast: Smoky Cape to Seal Rocks",
+      "Hunter Coast: Seal Rocks to Broken Bay",
+      "Sydney Coast: Broken Bay to Port Hacking",
+      "Illawarra Coast: Port Hacking to Ulladulla",
+      "Batemans Coast: Ulladulla to Montague Island",
+      "Eden Coast: Montague Island to Gabo Island"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDN20400",
+    "issued": "2026-12-20T17:00:00Z",
+    "service": "WSM",
+    "started": "2026-12-20T22:25:10Z",
+    "state": "NSW",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for New South Wales"
+  },
   "IDS20201": {
     "areas": [
       "Far West Coast: WA-SA Border to Fowlers Bay"
