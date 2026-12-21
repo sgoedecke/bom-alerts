@@ -100,6 +100,23 @@
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
   },
+  "IDS20299": {
+    "areas": [
+      "Eastern Eyre Peninsula",
+      "Lower Eyre Peninsula"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDS20299",
+    "issued": "2026-12-21T01:06:41Z",
+    "service": "WSF",
+    "started": "2026-12-21T16:52:48Z",
+    "state": "SA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDT20100": {
     "areas": [
       "Far North West Coast: Sandy Cape to Stanley",
