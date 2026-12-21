@@ -167,6 +167,25 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Victoria"
   },
+  "IDV22000": {
+    "areas": [
+      "Mallee",
+      "Northern Country",
+      "South West",
+      "Wimmera"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDV22000",
+    "issued": "2026-12-21T05:03:38Z",
+    "service": "WSF",
+    "started": "2026-12-21T16:52:48Z",
+    "state": "VIC",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDW20100": {
     "areas": [
       "Ningaloo Coast: North West Cape to Cape Cuvier",
