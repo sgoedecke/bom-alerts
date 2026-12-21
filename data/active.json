@@ -1,4 +1,21 @@
 {
+  "IDD20565": {
+    "areas": [
+      "Roper and Waterhouse Rivers",
+      "Waterhouse River",
+      "Waterhouse River at Beswick Bridge",
+      "Waterhouse River at Diljin Hill (Downstream)"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDD20565",
+    "issued": "2026-12-21T07:40:17Z",
+    "service": "HFW",
+    "started": "2026-12-21T16:52:48Z",
+    "state": "NT",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for the Waterhouse River"
+  },
   "IDN20400": {
     "areas": [
       "Macquarie Coast: Smoky Cape to Seal Rocks",
