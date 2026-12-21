@@ -134,6 +134,23 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
+  "IDT31100": {
+    "areas": [
+      "East Coast",
+      "Midlands"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDT31100",
+    "issued": "2026-12-21T05:01:57Z",
+    "service": "WSF",
+    "started": "2026-12-21T16:52:48Z",
+    "state": "TAS",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDV20600": {
     "areas": [
       "East Gippsland Coast: Lakes Entrance to 60nm east of Gabo Island"
