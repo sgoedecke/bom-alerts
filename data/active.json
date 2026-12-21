@@ -227,6 +227,22 @@
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
   },
+  "IDW30100": {
+    "areas": [
+      "Swan Inland North"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDW30100",
+    "issued": "2026-12-21T12:13:30Z",
+    "service": "WSF",
+    "started": "2026-12-21T16:52:48Z",
+    "state": "WA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDY21090": {
     "areas": [
       "Head Office"
