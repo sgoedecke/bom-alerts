@@ -36,6 +36,26 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for New South Wales"
   },
+  "IDN28522": {
+    "areas": [
+      "Hunter Coast: Seal Rocks to Broken Bay",
+      "Sydney Coast: Broken Bay to Port Hacking",
+      "Illawarra Coast: Port Hacking to Ulladulla",
+      "Batemans Coast: Ulladulla to Montague Island",
+      "Eden Coast: Montague Island to Gabo Island"
+    ],
+    "hazards": [
+      "Hazardous Surf Warning"
+    ],
+    "headline": "",
+    "id": "IDN28522",
+    "issued": "2026-12-22T05:41:47Z",
+    "service": "WSM",
+    "started": "2026-12-22T15:00:25Z",
+    "state": "NSW",
+    "sub_service": "WHS",
+    "title": "Hazardous Surf Warning for New South Wales"
+  },
   "IDQ20795": {
     "areas": [
       "Maroochy and Noosa Rivers",
