@@ -62,23 +62,6 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Maroochy and Noosa Rivers"
   },
-  "IDQ20842": {
-    "areas": [
-      "Wallam and Mungallala Creeks",
-      "Wallam Creek",
-      "Wallam Creek at Bollon Mary St",
-      "Wallam Creek at Cardiff"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDQ20842",
-    "issued": "2026-12-21T03:21:23Z",
-    "service": "HFW",
-    "started": "2026-12-21T16:52:48Z",
-    "state": "QLD",
-    "sub_service": "WFL",
-    "title": "Initial Minor Flood Warning for Wallam Creek"
-  },
   "IDS20201": {
     "areas": [
       "Far West Coast: WA-SA Border to Fowlers Bay"
