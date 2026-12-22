@@ -190,6 +190,22 @@
     "sub_service": "WRW",
     "title": "Road Weather Alert for Adelaide"
   },
+  "IDS20299": {
+    "areas": [
+      "North East Pastoral"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDS20299",
+    "issued": "2026-12-22T05:24:33Z",
+    "service": "WSF",
+    "started": "2026-12-22T15:00:25Z",
+    "state": "SA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDT20100": {
     "areas": [
       "Far North West Coast: Sandy Cape to Stanley",
