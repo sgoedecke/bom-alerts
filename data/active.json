@@ -241,6 +241,24 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Victoria"
   },
+  "IDV21037": {
+    "areas": [
+      "North East",
+      "West and South Gippsland",
+      "East Gippsland"
+    ],
+    "hazards": [
+      "DAMAGING WINDS"
+    ],
+    "headline": "Damaging winds over the alpine peaks.",
+    "id": "IDV21037",
+    "issued": "2026-12-22T17:14:26Z",
+    "service": "WSW",
+    "started": "2026-12-22T23:50:28Z",
+    "state": "VIC",
+    "sub_service": "WSW",
+    "title": "Severe Weather Warning"
+  },
   "IDV29000": {
     "areas": [
       "Wimmera",
