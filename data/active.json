@@ -231,6 +231,28 @@
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
   },
+  "IDV29000": {
+    "areas": [
+      "Wimmera",
+      "North Central",
+      "North East",
+      "South West",
+      "Central",
+      "West and South Gippsland",
+      "East Gippsland"
+    ],
+    "hazards": [
+      "Warning to Sheep Graziers"
+    ],
+    "headline": "",
+    "id": "IDV29000",
+    "issued": "2026-12-22T00:20:24Z",
+    "service": "WSP",
+    "started": "2026-12-22T01:27:16Z",
+    "state": "VIC",
+    "sub_service": "WSG",
+    "title": "Warning to Sheep Graziers"
+  },
   "IDW20100": {
     "areas": [
       "Ningaloo Coast: North West Cape to Cape Cuvier",
