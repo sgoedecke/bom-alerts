@@ -78,36 +78,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for South Australia"
   },
-  "IDS20290": {
-    "areas": [
-      "Eastern Eyre Peninsula",
-      "Lower Eyre Peninsula",
-      "Yorke Peninsula",
-      "North West Pastoral",
-      "North East Pastoral",
-      "West Coast",
-      "Flinders",
-      "Mid North",
-      "Mount Lofty Ranges",
-      "Kangaroo Island",
-      "Riverland",
-      "Murraylands",
-      "Upper South East",
-      "Lower South East"
-    ],
-    "hazards": [
-      "Catastrophic Fire Danger",
-      "Extreme Fire Danger"
-    ],
-    "headline": "",
-    "id": "IDS20290",
-    "issued": "2026-12-21T05:39:21Z",
-    "service": "WSF",
-    "started": "2026-12-21T16:52:48Z",
-    "state": "SA",
-    "sub_service": "WFW",
-    "title": "Fire Weather Warning"
-  },
   "IDS21037": {
     "areas": [
       "Eastern Eyre Peninsula",
