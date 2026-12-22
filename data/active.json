@@ -174,6 +174,22 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for South Australia"
   },
+  "IDS20240": {
+    "areas": [
+      "Adelaide"
+    ],
+    "hazards": [
+      "Road weather alert for slippery roads"
+    ],
+    "headline": "",
+    "id": "IDS20240",
+    "issued": "2026-12-22T12:11:18Z",
+    "service": "WSP",
+    "started": "2026-12-22T15:00:25Z",
+    "state": "SA",
+    "sub_service": "WRW",
+    "title": "Road Weather Alert for Adelaide"
+  },
   "IDT20100": {
     "areas": [
       "Far North West Coast: Sandy Cape to Stanley",
