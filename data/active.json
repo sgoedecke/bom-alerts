@@ -20,6 +20,26 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for New South Wales"
   },
+  "IDN21137": {
+    "areas": [
+      "Sydney Metropolitan",
+      "Mid North Coast",
+      "Hunter",
+      "Illawarra",
+      "South Coast"
+    ],
+    "hazards": [
+      "DAMAGING SURF and ABNORMALLY HIGH TIDES"
+    ],
+    "headline": "Damaging Surf conditions about exposed coasts from Thursday afternoon to Saturday morning combining with spring tides leading to possible localised coastal inundation.",
+    "id": "IDN21137",
+    "issued": "2026-12-23T11:31:51Z",
+    "service": "WSW",
+    "started": "2026-12-23T14:54:20Z",
+    "state": "NSW",
+    "sub_service": "WCH",
+    "title": "Coastal Hazard Warning"
+  },
   "IDN28522": {
     "areas": [
       "Hunter Coast: Seal Rocks to Broken Bay",
