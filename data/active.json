@@ -191,24 +191,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
-  "IDT29000": {
-    "areas": [
-      "East Coast",
-      "Midlands",
-      "South East"
-    ],
-    "hazards": [
-      "Warning to Sheep Graziers"
-    ],
-    "headline": "",
-    "id": "IDT29000",
-    "issued": "2026-12-22T00:20:27Z",
-    "service": "WSP",
-    "started": "2026-12-22T01:27:16Z",
-    "state": "TAS",
-    "sub_service": "WSG",
-    "title": "Warning to Sheep Graziers"
-  },
   "IDV20600": {
     "areas": [
       "East Gippsland Coast: Lakes Entrance to 60nm east of Gabo Island"
