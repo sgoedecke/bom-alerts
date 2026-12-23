@@ -98,6 +98,22 @@
     "sub_service": "WSG",
     "title": "Warning to Sheep Graziers"
   },
+  "IDQ20085": {
+    "areas": [
+      "Gold Coast Waters: Cape Moreton to Point Danger"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDQ20085",
+    "issued": "2026-12-23T23:10:53Z",
+    "service": "WSM",
+    "started": "2026-12-23T23:43:47Z",
+    "state": "QLD",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for Queensland"
+  },
   "IDQ20790": {
     "areas": [
       "Mary River",
