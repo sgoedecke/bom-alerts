@@ -114,6 +114,23 @@
     "sub_service": "WSG",
     "title": "Warning to Sheep Graziers"
   },
+  "IDN36503": {
+    "areas": [
+      "Cooks River",
+      "Georges and Woronora Rivers",
+      "Illawarra Coast",
+      "St Georges Basin"
+    ],
+    "hazards": [],
+    "headline": "ISOLATED MINOR FLOODING IS POSSIBLE IN THE COOKS RIVER, GEORGES RIVER AND ST GEORGES BASIN FROM FRIDAY AND SATURDAY",
+    "id": "IDN36503",
+    "issued": "2026-12-24T02:59:01Z",
+    "service": "HFW",
+    "started": "2026-12-24T14:51:48Z",
+    "state": "NSW",
+    "sub_service": "WFT",
+    "title": "Initial Flood Watch for parts of the Sydney and South Coast Catchments in New South Wales"
+  },
   "IDQ20085": {
     "areas": [
       "Gold Coast Waters: Cape Moreton to Point Danger"
