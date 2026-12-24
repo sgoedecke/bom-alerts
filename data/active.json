@@ -167,6 +167,24 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Cooks River"
   },
+  "IDN36669": {
+    "areas": [
+      "St Georges Basin",
+      "Sussex Inlet at Sussex Inlet",
+      "Tomerong Creek at Hawken Road",
+      "St Georges Basin at Island Point",
+      "Sussex Inlet at Badgee Bridge"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDN36669",
+    "issued": "2026-12-24T12:39:48Z",
+    "service": "HFW",
+    "started": "2026-12-24T14:51:48Z",
+    "state": "NSW",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for the St Georges Basin"
+  },
   "IDQ20085": {
     "areas": [
       "Gold Coast Waters: Cape Moreton to Point Danger"
