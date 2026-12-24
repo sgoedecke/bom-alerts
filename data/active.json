@@ -308,6 +308,26 @@
     "sub_service": "WSW",
     "title": "Severe Weather Warning"
   },
+  "IDV35010": {
+    "areas": [
+      "Bemm, Cann and Genoa Rivers",
+      "Snowy River",
+      "Tambo River",
+      "Mitchell River",
+      "Avon River",
+      "Macalister River",
+      "Thomson River"
+    ],
+    "hazards": [],
+    "headline": "MINOR FLOODING POSSIBLE IN THE FLOOD WATCH AREA FROM SATURDAY MORNING",
+    "id": "IDV35010",
+    "issued": "2026-12-24T03:05:21Z",
+    "service": "HFW",
+    "started": "2026-12-24T14:51:48Z",
+    "state": "VIC",
+    "sub_service": "WFT",
+    "title": "Initial Flood Watch for parts of Gippsland"
+  },
   "IDW20100": {
     "areas": [
       "Ningaloo Coast: North West Cape to Cape Cuvier",
