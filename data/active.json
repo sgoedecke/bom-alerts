@@ -131,6 +131,26 @@
     "sub_service": "WFT",
     "title": "Initial Flood Watch for parts of the Sydney and South Coast Catchments in New South Wales"
   },
+  "IDN36610": {
+    "areas": [
+      "Georges and Woronora Rivers",
+      "Woronora River",
+      "Woronora River at Woronora Bridge",
+      "Georges River at Liverpool",
+      "Georges River at Milperra",
+      "Georges River at Picnic Point",
+      "Woronora River at The Needles"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDN36610",
+    "issued": "2026-12-24T12:52:17Z",
+    "service": "HFW",
+    "started": "2026-12-24T14:51:48Z",
+    "state": "NSW",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for Woronora River"
+  },
   "IDQ20085": {
     "areas": [
       "Gold Coast Waters: Cape Moreton to Point Danger"
