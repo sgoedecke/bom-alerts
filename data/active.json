@@ -151,6 +151,23 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for Woronora River"
   },
+  "IDN36638": {
+    "areas": [
+      "Wallis Lake",
+      "Wallis Lake at Tuncurry (Point Rd)",
+      "Wallamba River at Nabiac",
+      "Wang Wauk River at Willina"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDN36638",
+    "issued": "2026-12-24T19:03:47Z",
+    "service": "HFW",
+    "started": "2026-12-24T23:27:48Z",
+    "state": "NSW",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for the Wallis Lake"
+  },
   "IDN36658": {
     "areas": [
       "Cooks River",
