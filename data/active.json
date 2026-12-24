@@ -353,6 +353,33 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Western Australia"
   },
+  "IDW30000": {
+    "areas": [
+      "Mid West",
+      "Watheroo",
+      "Mortlock",
+      "Avon",
+      "Swan Inland North",
+      "Brockman",
+      "Blackwood",
+      "Arthur",
+      "Lakes",
+      "Stirling North",
+      "Stirling West",
+      "Fitzgerald"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDW30000",
+    "issued": "2026-12-24T06:03:33Z",
+    "service": "WSF",
+    "started": "2026-12-24T14:51:48Z",
+    "state": "WA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDW30100": {
     "areas": [
       "Swan Inland North"
