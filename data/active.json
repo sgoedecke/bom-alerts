@@ -202,6 +202,20 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the St Georges Basin"
   },
+  "IDQ20018": {
+    "areas": [
+      "Queensland"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDQ20018",
+    "issued": "2026-12-25T21:31:33Z",
+    "service": "WSW",
+    "started": "2026-12-25T23:26:23Z",
+    "state": "QLD",
+    "sub_service": "WTC",
+    "title": "Tropical Cyclone Technical Bulletin"
+  },
   "IDQ20023": {
     "areas": [
       "Queensland Anonymous Locale 1",
