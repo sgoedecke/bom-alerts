@@ -1,20 +1,4 @@
 {
-  "IDD20105": {
-    "areas": [
-      "Gove Peninsula Coast: Cape Wessel to Cape Arnhem"
-    ],
-    "hazards": [
-      "Strong Wind Warning"
-    ],
-    "headline": "",
-    "id": "IDD20105",
-    "issued": "2026-12-24T11:00:00Z",
-    "service": "WSM",
-    "started": "2026-12-24T14:51:48Z",
-    "state": "NT",
-    "sub_service": "WMS",
-    "title": "Marine Wind Warning Summary for the Northern Territory"
-  },
   "IDN20400": {
     "areas": [
       "Macquarie Coast: Smoky Cape to Seal Rocks",
