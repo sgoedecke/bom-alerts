@@ -152,6 +152,22 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Wallis Lake"
   },
+  "IDN36652": {
+    "areas": [
+      "Myall River",
+      "Myall River at Bulahdelah",
+      "Myall River at Markwell"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDN36652",
+    "issued": "2026-12-25T05:56:48Z",
+    "service": "HFW",
+    "started": "2026-12-25T14:48:08Z",
+    "state": "NSW",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for the Myall River"
+  },
   "IDN36658": {
     "areas": [
       "Cooks River",
