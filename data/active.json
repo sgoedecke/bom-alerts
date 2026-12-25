@@ -202,6 +202,23 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the St Georges Basin"
   },
+  "IDQ20023": {
+    "areas": [
+      "Queensland Anonymous Locale 1",
+      "Cooktown",
+      "Peninsula",
+      "North Tropical Coast and Tablelands"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDQ20023",
+    "issued": "2026-12-25T12:45:08Z",
+    "service": "WSW",
+    "started": "2026-12-25T14:48:08Z",
+    "state": "QLD",
+    "sub_service": "WTC",
+    "title": "Tropical Cyclone Advice"
+  },
   "IDQ20085": {
     "areas": [
       "Gold Coast Waters: Cape Moreton to Point Danger"
