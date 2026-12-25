@@ -387,6 +387,29 @@
     "sub_service": "WFT",
     "title": "Initial Flood Watch for parts of Gippsland"
   },
+  "IDV36110": {
+    "areas": [
+      "Cann and Genoa Rivers",
+      "Bemm River",
+      "Cann River",
+      "Cann River at Chandlers Creek",
+      "Cann River at Weeragua",
+      "Genoa River",
+      "Genoa River at The Gorge",
+      "Bemm River at Princes Highway",
+      "Bemm River Upstream of Pumphouse",
+      "Genoa River at Wangarabell"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDV36110",
+    "issued": "2026-12-25T00:51:42Z",
+    "service": "HFW",
+    "started": "2026-12-25T14:48:08Z",
+    "state": "VIC",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for the Cann and Genoa Rivers and Flood warning for the Bemm River"
+  },
   "IDW20100": {
     "areas": [
       "Ningaloo Coast: North West Cape to Cape Cuvier",
