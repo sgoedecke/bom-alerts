@@ -276,6 +276,31 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Mary River"
   },
+  "IDQ65002": {
+    "areas": [
+      "Queensland Anonymous Locale 1",
+      "Cooktown",
+      "Peninsula",
+      "North Tropical Coast and Tablelands",
+      "Cairns",
+      "Innisfail",
+      "Mareeba",
+      "Palmerville",
+      "Atherton",
+      "Thursday Island",
+      "Coen",
+      "Gulf Country"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDQ65002",
+    "issued": "2026-12-25T12:45:34Z",
+    "service": "WSW",
+    "started": "2026-12-25T14:48:08Z",
+    "state": "QLD",
+    "sub_service": "WTC",
+    "title": "Tropical Cyclone Forecast Track Map – Qld"
+  },
   "IDT20100": {
     "areas": [
       "Far North West Coast: Sandy Cape to Stanley",
