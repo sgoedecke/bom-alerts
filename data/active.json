@@ -410,6 +410,35 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Cann and Genoa Rivers and Flood warning for the Bemm River"
   },
+  "IDV36120": {
+    "areas": [
+      "Snowy River",
+      "Snowy River downstream of McKillops Bridge",
+      "Snowy River at Basin Creek",
+      "Snowy River at Jarrahmond",
+      "Snowy River at Dalgety Weir",
+      "Bombala River at Bibbenluke",
+      "Bombala River at Bombala",
+      "Little Plain Creek at Wellesley (Rowes)",
+      "Delegate River at Quidong",
+      "Mclaughlin River at The Hut",
+      "Snowy River at Burnt Hut Crossing",
+      "Suggan Buggan River at Suggan Buggan",
+      "Snowy River at McKillops Bridge",
+      "Buchan River at Buchan",
+      "Snowy River at Orbost",
+      "Brodribb River at Sardine Creek"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDV36120",
+    "issued": "2026-12-25T01:52:02Z",
+    "service": "HFW",
+    "started": "2026-12-25T14:48:08Z",
+    "state": "VIC",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for the Snowy River"
+  },
   "IDW20100": {
     "areas": [
       "Ningaloo Coast: North West Cape to Cape Cuvier",
