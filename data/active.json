@@ -54,6 +54,20 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the St Georges Basin"
   },
+  "IDQ20008": {
+    "areas": [
+      "Queensland"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDQ20008",
+    "issued": "2026-12-26T12:43:14Z",
+    "service": "WSM",
+    "started": "2026-12-26T14:11:58Z",
+    "state": "QLD",
+    "sub_service": "WTC",
+    "title": "Ocean Wind Warning for Metarea 10 Northeast for Tropical Cyclone"
+  },
   "IDQ20018": {
     "areas": [
       "Queensland"
