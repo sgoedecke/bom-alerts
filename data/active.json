@@ -115,6 +115,22 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Queensland"
   },
+  "IDQ20900": {
+    "areas": [
+      "Jeannie River",
+      "Endeavour River",
+      "Daintree River"
+    ],
+    "hazards": [],
+    "headline": "FLOODING POSSIBLE FROM LATE SUNDAY ACROSS EASTERN CAPE YORK PENINSULA AND NORTH TROPICAL COAST CATCHMENTS",
+    "id": "IDQ20900",
+    "issued": "2026-12-26T02:56:46Z",
+    "service": "HFW",
+    "started": "2026-12-26T14:11:58Z",
+    "state": "QLD",
+    "sub_service": "WFT",
+    "title": "Initial Flood Watch for parts of the Eastern Cape York Peninsula and North Tropical Coast"
+  },
   "IDQ65002": {
     "areas": [
       "Queensland Anonymous Locale 1",
