@@ -143,23 +143,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
-  "IDV21037": {
-    "areas": [
-      "North East",
-      "East Gippsland"
-    ],
-    "hazards": [
-      "DAMAGING WINDS"
-    ],
-    "headline": "Damaging southerly winds increasing on Friday about the alpine peaks.",
-    "id": "IDV21037",
-    "issued": "2026-12-24T11:57:38Z",
-    "service": "WSW",
-    "started": "2026-12-24T14:51:48Z",
-    "state": "VIC",
-    "sub_service": "WSW",
-    "title": "Severe Weather Warning"
-  },
   "IDV29000": {
     "areas": [
       "East Gippsland"
