@@ -136,23 +136,6 @@
     "sub_service": "WTC",
     "title": "Tropical Cyclone Forecast Track Map – Qld"
   },
-  "IDT20100": {
-    "areas": [
-      "Far North West Coast: Sandy Cape to Stanley",
-      "Central West Coast: Low Rocky Point to Sandy Cape"
-    ],
-    "hazards": [
-      "Strong Wind Warning"
-    ],
-    "headline": "",
-    "id": "IDT20100",
-    "issued": "2026-12-20T17:12:38Z",
-    "service": "WSM",
-    "started": "2026-12-20T22:25:10Z",
-    "state": "TAS",
-    "sub_service": "WMS",
-    "title": "Marine Wind Warning Summary for Tasmania"
-  },
   "IDV35010": {
     "areas": [
       "Bemm, Cann and Genoa Rivers",
