@@ -36,22 +36,6 @@
     "sub_service": "WFT",
     "title": "Initial Flood Watch for parts of the Sydney and South Coast Catchments in New South Wales"
   },
-  "IDN36658": {
-    "areas": [
-      "Cooks River",
-      "Cooks River at Tempe Bridge",
-      "Cooks River at Canterbury Road"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDN36658",
-    "issued": "2026-12-24T12:48:08Z",
-    "service": "HFW",
-    "started": "2026-12-24T14:51:48Z",
-    "state": "NSW",
-    "sub_service": "WFL",
-    "title": "Initial Minor Flood Warning for the Cooks River"
-  },
   "IDN36669": {
     "areas": [
       "St Georges Basin",
