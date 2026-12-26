@@ -136,6 +136,22 @@
     "sub_service": "WTC",
     "title": "Tropical Cyclone Forecast Track Map – Qld"
   },
+  "IDS20201": {
+    "areas": [
+      "Far West Coast: WA-SA Border to Fowlers Bay"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDS20201",
+    "issued": "2026-12-26T21:01:48Z",
+    "service": "WSM",
+    "started": "2026-12-26T22:48:28Z",
+    "state": "SA",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for South Australia"
+  },
   "IDV35010": {
     "areas": [
       "Bemm, Cann and Genoa Rivers",
