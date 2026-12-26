@@ -143,22 +143,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Tasmania"
   },
-  "IDV29000": {
-    "areas": [
-      "East Gippsland"
-    ],
-    "hazards": [
-      "Warning to Sheep Graziers"
-    ],
-    "headline": "",
-    "id": "IDV29000",
-    "issued": "2026-12-24T19:53:40Z",
-    "service": "WSP",
-    "started": "2026-12-24T23:27:48Z",
-    "state": "VIC",
-    "sub_service": "WSG",
-    "title": "Warning to Sheep Graziers"
-  },
   "IDV35010": {
     "areas": [
       "Bemm, Cann and Genoa Rivers",
