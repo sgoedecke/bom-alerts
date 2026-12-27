@@ -196,6 +196,24 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Western Australia"
   },
+  "IDW21037": {
+    "areas": [
+      "Goldfields",
+      "Eucla",
+      "South Interior"
+    ],
+    "hazards": [
+      "DAMAGING WINDS"
+    ],
+    "headline": "Damaging winds behind a cool change on Monday afternoon and evening",
+    "id": "IDW21037",
+    "issued": "2026-12-27T14:03:56Z",
+    "service": "WSW",
+    "started": "2026-12-27T14:35:52Z",
+    "state": "WA",
+    "sub_service": "WSW",
+    "title": "Severe Weather Warning"
+  },
   "IDY21010": {
     "areas": [
       "Head Office"
