@@ -62,6 +62,23 @@
     "sub_service": "WFT",
     "title": "Initial Flood Watch for parts of the Eastern Cape York Peninsula and North Tropical Coast"
   },
+  "IDQ21037": {
+    "areas": [
+      "Peninsula",
+      "North Tropical Coast and Tablelands"
+    ],
+    "hazards": [
+      "HEAVY, LOCALLY INTENSE RAINFALL and DAMAGING WINDS"
+    ],
+    "headline": "HEAVY TO INTENSE RAINFALL AND DAMAGING WIND GUSTS LIKELY FOR FAR NORTH QUEENSLAND TODAY.",
+    "id": "IDQ21037",
+    "issued": "2026-12-27T22:02:29Z",
+    "service": "WSW",
+    "started": "2026-12-27T22:53:05Z",
+    "state": "QLD",
+    "sub_service": "WSW",
+    "title": "Severe Weather Warning"
+  },
   "IDQ65002": {
     "areas": [
       "Queensland Anonymous Locale 1",
