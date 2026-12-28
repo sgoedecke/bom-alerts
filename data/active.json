@@ -198,6 +198,28 @@
     "sub_service": "WSW",
     "title": "Severe Weather Warning"
   },
+  "IDV22000": {
+    "areas": [
+      "Mallee",
+      "South West",
+      "Wimmera",
+      "Central",
+      "North Central",
+      "Northern Country"
+    ],
+    "hazards": [
+      "Catastrophic Fire Danger",
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDV22000",
+    "issued": "2026-12-28T04:59:51Z",
+    "service": "WSF",
+    "started": "2026-12-28T17:51:34Z",
+    "state": "VIC",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDW20100": {
     "areas": [
       "Ningaloo Coast: North West Cape to Cape Cuvier",
