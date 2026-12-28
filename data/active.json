@@ -15,31 +15,6 @@
     "sub_service": "WFT",
     "title": "Initial Flood Watch for parts of the Eastern Cape York Peninsula and North Tropical Coast"
   },
-  "IDQ65002": {
-    "areas": [
-      "Queensland Anonymous Locale 1",
-      "Cooktown",
-      "Peninsula",
-      "North Tropical Coast and Tablelands",
-      "Cairns",
-      "Innisfail",
-      "Mareeba",
-      "Palmerville",
-      "Atherton",
-      "Thursday Island",
-      "Coen",
-      "Gulf Country"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDQ65002",
-    "issued": "2026-12-25T12:45:34Z",
-    "service": "WSW",
-    "started": "2026-12-25T14:48:08Z",
-    "state": "QLD",
-    "sub_service": "WTC",
-    "title": "Tropical Cyclone Forecast Track Map – Qld"
-  },
   "IDS20201": {
     "areas": [
       "Far West Coast: WA-SA Border to Fowlers Bay"
