@@ -105,23 +105,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Western Australia"
   },
-  "IDW30000": {
-    "areas": [
-      "South Interior",
-      "Eucla"
-    ],
-    "hazards": [
-      "Extreme Fire Danger"
-    ],
-    "headline": "",
-    "id": "IDW30000",
-    "issued": "2026-12-27T05:31:47Z",
-    "service": "WSF",
-    "started": "2026-12-27T14:35:52Z",
-    "state": "WA",
-    "sub_service": "WFW",
-    "title": "Fire Weather Warning"
-  },
   "IDY21010": {
     "areas": [
       "Head Office"
