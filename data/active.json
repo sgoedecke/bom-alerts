@@ -178,6 +178,26 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Victoria"
   },
+  "IDV21037": {
+    "areas": [
+      "Mallee",
+      "Wimmera",
+      "South West",
+      "Central",
+      "West and South Gippsland"
+    ],
+    "hazards": [
+      "DAMAGING WINDS"
+    ],
+    "headline": "Damaging wind gusts expected on Tuesday.",
+    "id": "IDV21037",
+    "issued": "2026-12-28T11:52:30Z",
+    "service": "WSW",
+    "started": "2026-12-28T17:51:34Z",
+    "state": "VIC",
+    "sub_service": "WSW",
+    "title": "Severe Weather Warning"
+  },
   "IDW20100": {
     "areas": [
       "Ningaloo Coast: North West Cape to Cape Cuvier",
