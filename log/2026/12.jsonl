@@ -305,3 +305,4 @@
 {"detected": "2026-12-29T15:48:11Z", "event": "end", "id": "IDN22000", "issued": null, "reason": "removed", "service": "WSF", "started": "2026-12-28T17:51:34Z", "state": "NSW", "sub_service": "WFW", "title": "Fire Weather Warning"}
 {"detected": "2026-12-29T15:48:11Z", "event": "end", "id": "IDS20290", "issued": null, "reason": "removed", "service": "WSF", "started": "2026-12-28T17:51:34Z", "state": "SA", "sub_service": "WFW", "title": "Fire Weather Warning"}
 {"detected": "2026-12-29T15:48:11Z", "event": "end", "id": "IDS21038", "issued": null, "reason": "removed", "service": "WSW", "started": "2026-12-28T17:51:34Z", "state": "SA", "sub_service": "WSW", "title": "Severe Weather Warning"}
+{"detected": "2026-12-29T15:48:11Z", "event": "end", "id": "IDV21037", "issued": "2026-12-29T11:01:40Z", "reason": "cancelled", "service": "WSW", "started": "2026-12-28T17:51:34Z", "state": "VIC", "sub_service": "WSW", "title": "Severe Weather Warning"}
