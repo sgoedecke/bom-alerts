@@ -16,6 +16,22 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for New South Wales"
   },
+  "IDN22001": {
+    "areas": [
+      "Central Ranges"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDN22001",
+    "issued": "2026-12-29T04:55:36Z",
+    "service": "WSF",
+    "started": "2026-12-29T15:48:11Z",
+    "state": "NSW",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDS20201": {
     "areas": [
       "Far West Coast: WA-SA Border to Fowlers Bay"
