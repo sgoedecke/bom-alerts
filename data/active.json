@@ -32,27 +32,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for South Australia"
   },
-  "IDS21038": {
-    "areas": [
-      "Mid North",
-      "Mount Lofty Ranges",
-      "Riverland",
-      "Murraylands",
-      "Upper South East",
-      "Lower South East"
-    ],
-    "hazards": [
-      "DAMAGING WINDS"
-    ],
-    "headline": "Damaging wind gusts expected on Tuesday.",
-    "id": "IDS21038",
-    "issued": "2026-12-28T12:19:00Z",
-    "service": "WSW",
-    "started": "2026-12-28T17:51:34Z",
-    "state": "SA",
-    "sub_service": "WSW",
-    "title": "Severe Weather Warning"
-  },
   "IDT20100": {
     "areas": [
       "Far North West Coast: Sandy Cape to Stanley",

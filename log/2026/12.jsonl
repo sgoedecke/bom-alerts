@@ -304,3 +304,4 @@
 {"detected": "2026-12-29T02:24:52Z", "event": "end", "id": "IDY21040", "issued": null, "reason": "removed", "service": "WSM", "started": "2026-12-28T17:51:34Z", "state": "AUS", "sub_service": "WOW", "title": "FINAL GALE WARNING 5 FOR WESTERN AREA"}
 {"detected": "2026-12-29T15:48:11Z", "event": "end", "id": "IDN22000", "issued": null, "reason": "removed", "service": "WSF", "started": "2026-12-28T17:51:34Z", "state": "NSW", "sub_service": "WFW", "title": "Fire Weather Warning"}
 {"detected": "2026-12-29T15:48:11Z", "event": "end", "id": "IDS20290", "issued": null, "reason": "removed", "service": "WSF", "started": "2026-12-28T17:51:34Z", "state": "SA", "sub_service": "WFW", "title": "Fire Weather Warning"}
+{"detected": "2026-12-29T15:48:11Z", "event": "end", "id": "IDS21038", "issued": null, "reason": "removed", "service": "WSW", "started": "2026-12-28T17:51:34Z", "state": "SA", "sub_service": "WSW", "title": "Severe Weather Warning"}
