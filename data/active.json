@@ -50,6 +50,26 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Queensland"
   },
+  "IDQ20809": {
+    "areas": [
+      "Bremer River and Warrill Creek",
+      "Warrill Creek",
+      "Warrill Creek at Kalbar",
+      "Warrill Creek at Harrisville",
+      "Warrill Creek at Amberley",
+      "Bremer River at Walloon",
+      "Warrill Creek at Kalbar Weir HW"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDQ20809",
+    "issued": "2026-12-31T11:54:49Z",
+    "service": "HFW",
+    "started": "2026-12-31T15:18:28Z",
+    "state": "QLD",
+    "sub_service": "WFL",
+    "title": "Initial Minor Flood Warning for Warrill Creek"
+  },
   "IDT20100": {
     "areas": [
       "Far North West Coast: Sandy Cape to Stanley",
