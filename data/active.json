@@ -32,6 +32,24 @@
     "sub_service": "WSG",
     "title": "Warning to Sheep Graziers"
   },
+  "IDQ20085": {
+    "areas": [
+      "Sunshine Coast Waters: Double Island Point to Cape Moreton",
+      "Moreton Bay",
+      "Gold Coast Waters: Cape Moreton to Point Danger"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDQ20085",
+    "issued": "2026-12-30T23:00:00Z",
+    "service": "WSM",
+    "started": "2026-12-31T00:28:12Z",
+    "state": "QLD",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for Queensland"
+  },
   "IDS20201": {
     "areas": [
       "Far West Coast: WA-SA Border to Fowlers Bay"
