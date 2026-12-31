@@ -136,20 +136,6 @@
     "sub_service": "WOW",
     "title": "STORM FORCE WARNING 3 FOR SOUTHEASTERN AREA"
   },
-  "IDY21030": {
-    "areas": [
-      "Head Office"
-    ],
-    "hazards": [],
-    "headline": "",
-    "id": "IDY21030",
-    "issued": "2026-12-28T11:53:08Z",
-    "service": "WSM",
-    "started": "2026-12-28T17:51:34Z",
-    "state": "AUS",
-    "sub_service": "WOW",
-    "title": "GALE WARNING 4 FOR SOUTHERN AREA"
-  },
   "IDY21040": {
     "areas": [
       "Head Office"
