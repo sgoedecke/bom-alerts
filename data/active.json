@@ -32,23 +32,6 @@
     "sub_service": "WSG",
     "title": "Warning to Sheep Graziers"
   },
-  "IDQ21033": {
-    "areas": [
-      "Darling Downs and Granite Belt",
-      "Southeast Coast"
-    ],
-    "hazards": [
-      "HEAVY RAINFALL and DAMAGING WINDS"
-    ],
-    "headline": "Severe thunderstorms continue in the Southeast this evening.",
-    "id": "IDQ21033",
-    "issued": "2026-12-30T14:54:55Z",
-    "service": "WSW",
-    "started": "2026-12-30T15:12:43Z",
-    "state": "QLD",
-    "sub_service": "WST",
-    "title": "Severe Thunderstorm Warning"
-  },
   "IDQ21035": {
     "areas": [
       "Greater Brisbane and Surrounds",
