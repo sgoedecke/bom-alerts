@@ -16,22 +16,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for New South Wales"
   },
-  "IDN29000": {
-    "areas": [
-      "Snowy Mountains"
-    ],
-    "hazards": [
-      "Warning to Sheep Graziers"
-    ],
-    "headline": "",
-    "id": "IDN29000",
-    "issued": "2026-12-29T23:51:38Z",
-    "service": "WSP",
-    "started": "2026-12-30T00:39:37Z",
-    "state": "NSW",
-    "sub_service": "WSG",
-    "title": "Warning to Sheep Graziers"
-  },
   "IDQ20085": {
     "areas": [
       "Sunshine Coast Waters: Double Island Point to Cape Moreton",
