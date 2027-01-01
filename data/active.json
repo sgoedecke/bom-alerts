@@ -139,6 +139,24 @@
     "sub_service": "WFW",
     "title": "Fire Weather Warning"
   },
+  "IDW30100": {
+    "areas": [
+      "Watheroo",
+      "Swan Inland North",
+      "Swan Inland South"
+    ],
+    "hazards": [
+      "Extreme Fire Danger"
+    ],
+    "headline": "",
+    "id": "IDW30100",
+    "issued": "2027-01-01T08:31:28Z",
+    "service": "WSF",
+    "started": "2027-01-01T15:50:18Z",
+    "state": "WA",
+    "sub_service": "WFW",
+    "title": "Fire Weather Warning"
+  },
   "IDY21050": {
     "areas": [
       "Head Office"
