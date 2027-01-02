@@ -147,5 +147,19 @@
     "state": "AUS",
     "sub_service": "WOW",
     "title": "GALE WARNING 9 FOR SOUTHERN AREA"
+  },
+  "IDY21090": {
+    "areas": [
+      "Head Office"
+    ],
+    "hazards": [],
+    "headline": "",
+    "id": "IDY21090",
+    "issued": "2027-01-01T23:45:44Z",
+    "service": "WSM",
+    "started": "2027-01-02T00:44:13Z",
+    "state": "AUS",
+    "sub_service": "WOW",
+    "title": "GALE WARNING 10 FOR SOUTHERN AND SOUTHEASTERN AREA"
   }
 }
