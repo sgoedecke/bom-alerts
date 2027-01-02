@@ -32,6 +32,24 @@
     "sub_service": "WFL",
     "title": "Initial Minor Flood Warning for the Paroo River (NSW)"
   },
+  "IDQ20085": {
+    "areas": [
+      "North East Gulf of Carpentaria: Cape Keerweer to Crab Island",
+      "Torres Strait",
+      "Mackay Coast: Bowen to St Lawrence"
+    ],
+    "hazards": [
+      "Strong Wind Warning"
+    ],
+    "headline": "",
+    "id": "IDQ20085",
+    "issued": "2027-01-01T23:21:50Z",
+    "service": "WSM",
+    "started": "2027-01-02T00:44:13Z",
+    "state": "QLD",
+    "sub_service": "WMS",
+    "title": "Marine Wind Warning Summary for Queensland"
+  },
   "IDT20100": {
     "areas": [
       "Far North West Coast: Sandy Cape to Stanley",
