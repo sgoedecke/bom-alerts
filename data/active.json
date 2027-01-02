@@ -68,23 +68,6 @@
     "sub_service": "WMS",
     "title": "Marine Wind Warning Summary for Western Australia"
   },
-  "IDW30000": {
-    "areas": [
-      "Mid West",
-      "Swan Inland South"
-    ],
-    "hazards": [
-      "Extreme Fire Danger"
-    ],
-    "headline": "",
-    "id": "IDW30000",
-    "issued": "2026-12-31T06:48:16Z",
-    "service": "WSF",
-    "started": "2026-12-31T15:18:28Z",
-    "state": "WA",
-    "sub_service": "WFW",
-    "title": "Fire Weather Warning"
-  },
   "IDW30100": {
     "areas": [
       "Watheroo",
